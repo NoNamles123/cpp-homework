@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="C++ OOP013_Horpynych/C++ OOP013_Horpynych.vcxproj" />
+</Solution>
